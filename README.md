@@ -2,7 +2,7 @@
 
 Para aprender a usar Git y Github van a tener que clonar este repositorio, añadir su nombre y mail al **README.md**, y publicarlo de manera pública.
 
-Bruno Vega
+Ezequiel Quispe
 
-b.vega@bue.edu.ar
+eze.qz787@gmail.com
 
